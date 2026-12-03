@@ -47,6 +47,7 @@ def main() -> int:
     if target.read_bytes() != ENTRY.encode("utf-8"):
         print("entry.txt bytes differ from the entry", file=sys.stderr)
         return 1
+    print(f"entry.txt: {len(ENTRY)} chars, readback ok")
     return 0
 
 
