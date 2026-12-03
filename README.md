@@ -1,8 +1,8 @@
 # The Microwave's Best Excuse — syukuran entry
 
 [![The Microwave's Best Excuse](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488.svg)](https://make.fun/competitions/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
-[![Rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/syukuran/makefun-microwave-1202-syukuran/rank.svg)](https://make.fun/competitions/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
-[![Reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/syukuran/makefun-microwave-1202-syukuran/reward.svg)](https://make.fun/competitions/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![Rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/berkahmuse/makefun-microwave-1202-syukuran/rank.svg)](https://make.fun/competitions/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![Reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/berkahmuse/makefun-microwave-1202-syukuran/reward.svg)](https://make.fun/competitions/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 
 Entry for [The Microwave's Best Excuse](https://make.fun/competitions/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 on [make.fun](https://make.fun): one line, 280 characters or fewer,
